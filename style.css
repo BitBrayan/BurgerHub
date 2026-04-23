@@ -1,0 +1,175 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+/* base */
+
+body{
+    display: flex;
+    flex-direction: column;
+    min-height: 80vh;
+}
+
+main {
+    flex: 1; 
+}
+
+.container {
+    box-sizing: border-box;
+    width: 80%;
+    min-height: 80vh;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 1);
+    border-radius: 25px;
+    margin: 20px auto;
+    background-color: purple;
+}
+
+/* header */
+
+header{
+    background-color: yellow;
+    height: 100px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    box-shadow: 0px -5px 20px rgba(0, 0, 0, 0.4); 
+}
+
+.logo{
+    height: 100%;
+    display: flex;
+    align-items: left;
+    justify-content: left;
+    padding: 0 20px;
+}
+
+.logo img {
+    height: 100%;
+}
+
+nav{
+    background-color: purple;
+    height: 80%;
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 20px;
+    border-radius:  25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    border-top: 2px solid yellow;
+    color: yellow;
+}
+
+/* footer */
+
+footer {
+    background-color: yellow;
+    min-height: 12vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    box-shadow: 0px -5px 20px rgba(0, 0, 0, 0.4); 
+}
+
+footer p {
+    color: black;
+    font-size: 16px;
+    font-family: sans-serif;
+}
+
+footer a {
+    color: black;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.6s;
+}
+
+footer a:hover {
+    color: purple;
+    text-decoration: underline;
+}
+
+/* cards */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.produto {
+    background-color: yellow;
+    border-radius: 15px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.7);
+}
+
+.CardImagem img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+    padding: 10px;
+}
+
+.InformacoesProduto{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.4);
+}
+.produto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.7);
+    transition: 0.4s;
+}
+
+.produto h1 {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    width: 90%;
+    background-color: purple;
+    padding: 5px;
+    color: yellow;
+    border-radius: 5px;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.produto h2{
+    margin: auto;
+    padding: 15px;
+    font-size: 20px;
+    color: purple;
+}
+
+.produto p{
+    margin: 10px 0;
+    font-size: 18px;
+    font-weight: bold;
+}
