@@ -47,4 +47,17 @@ setInterval(() => {
     showSlide(currentSlide + 1);
 }, 5000);
 
+/*modo escuro*/
+const modoEscuroBtn = document.getElementById("dark-mode-toggle");
+const body = document.body;
+
+modoEscuroBtn.addEventListener("click", () => {
+    body.classList.toggle("dark-mode");
+    if (body.classList.contains("dark-mode")) {
+        modoEscuroBtn.textContent = "🌙";
+    } else {
+        modoEscuroBtn.textContent = "☀️";
+    }
+});
+
 
